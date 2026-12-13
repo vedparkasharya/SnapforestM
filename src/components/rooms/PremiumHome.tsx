@@ -98,6 +98,17 @@ export default function PremiumHome() {
           <motion.div className="sf-reference-visual" initial={{opacity:0,x:20}} animate={{opacity:1,x:0}} transition={{duration:.75,delay:.1}}>
             <Image src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=2000&q=92" alt="Professional music and podcast recording studio with warm lighting" fill priority sizes="(max-width: 800px) 100vw, 62vw" className="sf-reference-photo"/>
             <div className="sf-reference-photo-shade"/>
+            <div className="sf-3d-stage" aria-hidden="true">
+              <div className="sf-3d-orbit sf-3d-orbit-one"/>
+              <div className="sf-3d-orbit sf-3d-orbit-two"/>
+              <div className="sf-3d-orbit sf-3d-orbit-three"/>
+              <div className="sf-3d-core"><span/><i/><b/></div>
+              <div className="sf-3d-chip sf-3d-chip-top"><span className="sf-3d-chip-dot"/> IMMERSIVE CREATOR SPACE</div>
+              <div className="sf-3d-chip sf-3d-chip-bottom"><strong>360°</strong><span>YOUR SPACE<br/>YOUR STORY</span></div>
+              <div className="sf-3d-particle sf-3d-particle-a"/>
+              <div className="sf-3d-particle sf-3d-particle-b"/>
+              <div className="sf-3d-particle sf-3d-particle-c"/>
+            </div>
             <div className="sf-reference-room-label"><span>FEATURED STUDIO</span><strong>Pro Audio Studio</strong><p><MapPin size={15}/> Patna, Bihar</p></div>
             <div className="sf-reference-price"><strong>₹499</strong><span>/ hour</span><Link href="/rooms">Book Now <ArrowRight size={15}/></Link></div>
             <div className="sf-reference-arrows"><Link href="/rooms" aria-label="Previous featured studio"><ArrowLeftIcon/></Link><Link href="/rooms" aria-label="Next featured studio"><ArrowRight size={20}/></Link></div>
